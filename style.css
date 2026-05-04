@@ -1,0 +1,57 @@
+body {
+    background-color: #f0f0f0;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    margin: 0;
+    color: #222;
+}
+
+.hero {
+    background-color: #002d5e;
+    color: #ffffff;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 3rem;
+    letter-spacing: 3px;
+}
+
+.main-container {
+    max-width: 850px;
+    margin: -40px auto 40px auto;
+}
+
+.intro-box {
+    background-color: #ffffff;
+    padding: 40px;
+    border-top: 5px solid #00a8cc;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    margin: 20px 0;
+}
+
+.fact-box {
+    background-color: #d1ecf1;
+    padding: 25px;
+    margin-bottom: 15px;
+    border-left: 10px solid #0c5460;
+}
+
+.second {
+    background-color: #e2e3e5;
+    border-left: 10px solid #383d41;
+}
+
+h3 {
+    margin-top: 0;
+}
+
+.bottom-bar {
+    text-align: center;
+    padding: 30px;
+    font-weight: bold;
+}
